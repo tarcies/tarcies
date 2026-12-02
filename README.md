@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on my (Portfolio)[https://tarcies.dev]
+- 🌱 I’m currently learning React.js & TypeScript
 <!--
 **tarcies/tarcies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
