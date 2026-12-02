@@ -22,9 +22,9 @@
 ## 🔭 What I'm up to
 
 - 🌐 Launching a React + Cloudflare website for a Sunshine Coast minibus company (pro bono)
-- 🔐 Writing up security and CTF work: [add your latest write-up or TryHackMe path]
-- 📚 Learning: [Next.js] · [a headless CMS] · [anything else on your list]
-- 💬 Ask me about: accessibility and Lighthouse tuning, API design, TypeScript, microcontrollers
+- 🔐 Building my cybersecurity skills with [**TryHackMe**](https://tryhackme.com/p/tarcies)
+- 📚 Learning: React.js · TypeScript · Next.js
+- 💬 Ask me about: accessibility, API design, TypeScript, microcontrollers
 
 ## 🧰 Tech stack
 
