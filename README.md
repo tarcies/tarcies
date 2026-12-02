@@ -90,6 +90,8 @@
 
 3D modelling and Animation in Blender · Video Editing in DaVinci Resolve · 3D Printing · Soldering and Microcontroller Builds with Arduino, ESP32 and Raspberry Pi
 
+<br/>
+
 ---
 
 <p align="center">
