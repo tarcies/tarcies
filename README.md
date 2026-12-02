@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Tereza 👋</h1>
 
 <p align="center">
-  <b>Web developer · backend &amp; security tinkerer · maker</b><br/>
+  <b>Web Developer · Backend &amp; Security Tinkerer · Maker</b><br/>
   Bachelor of ICT at the University of the Sunshine Coast, Queensland
 </p>
 
@@ -11,22 +11,22 @@
   <a href="mailto:me@tarcies.dev"><img src="https://img.shields.io/badge/Email-me%40tarcies.dev-444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<!-- Optional animated tagline (third-party service; delete if it doesn't load)
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=520&lines=Building+accessible+React+sites;Securing+APIs+and+sessions;Learning+something+new+every+week" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&duration=10000&color=4CF72C&center=true&vCenter=true&repeat=false&width=435&lines=glorp" alt="Typing SVG" />
 </p>
--->
 
 ---
 
-## 🔭 What I'm up to
+## 🔭 What I'm Up To
 
 - 🌐 Launching a React + Cloudflare website for a Sunshine Coast minibus company (pro bono)
 - 🔐 Building my cybersecurity skills with [**TryHackMe**](https://tryhackme.com/p/tarcies)
 - 📚 Learning: React.js · TypeScript · Next.js
-- 💬 Ask me about: accessibility, API design, TypeScript, microcontrollers
+- 💬 Ask me about: Web Design, API Design, TypeScript, Microcontrollers
 
-## 🧰 Tech stack
+<br/>
+
+## 🧰 Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
@@ -55,7 +55,9 @@
   <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity"/>
 </p>
 
-## 🚀 Featured work
+<br/>
+
+## 🚀 Featured Work
 
 | Project | Stack | What it does |
 | --- | --- | --- |
@@ -65,11 +67,15 @@
 | **[Pomogotchi](https://github.com/tarcies/pomogotchi)** | ESP32, C++ | A Pomodoro-meets-Tamagotchi focus device with environmental monitoring. |
 | **Industry capstone** | TypeScript, React, Express, Redis, Docker, Azure | A credential verifier proof of concept for an industry client: secure sessions, over 90% test coverage, CI/CD. Code is private at the client's request; see [White Paper](https://anonyome.com/wp-content/uploads/2025/12/Digital-Credentials-for-Education-White-Paper-1.pdf). |
 
-## 🔐 Security and networking
+<br/>
+
+## 🔐 Security and Networking
 
 - 🚩 CrikeyCon CTF Brisbane (2024 & 2026)
 - 📘 Cisco NetAcad CCNA course series, plus Microsoft DP-900 and SC-900
 <!-- - 🧪 Write-ups: [link] · [link] -->
+
+<br/>
 
 ## 📊 GitHub snapshot
 
@@ -78,9 +84,11 @@
   <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tarcies&layout=compact&hide_border=true&theme=dark" alt="Top languages"/>
 </p>
 
-## 🎲 Off the clock
+<br/>
 
-3D modelling and animation in Blender · video editing in DaVinci Resolve · 3D printing · soldering and microcontroller builds with Arduino, ESP32 and Raspberry Pi
+## 🎲 Off the Clock
+
+3D modelling and Animation in Blender · Video Editing in DaVinci Resolve · 3D Printing · Soldering and Microcontroller Builds with Arduino, ESP32 and Raspberry Pi
 
 ---
 
