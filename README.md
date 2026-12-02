@@ -63,7 +63,7 @@
 | **[TrailHire](https://github.com/tarcies/trailhire)** | Python, Flask, Redis | Outdoor equipment rental app with live stock updates, user/admin accounts and hire lists. |
 | **[ReefWatch](https://github.com/tarcies/reefwatch)** | Python, Flask, MongoDB, SQL | Tracks survey records, field equipment and partner organisations for a marine conservation group. |
 | **[Pomogotchi](https://github.com/tarcies/pomogotchi)** | ESP32, C++ | A Pomodoro-meets-Tamagotchi focus device with environmental monitoring. |
-| **Industry capstone** | TypeScript, React, Express, Redis, Docker, Azure | A credential verifier proof of concept for an industry client: secure sessions, over 90% test coverage, CI/CD. Code is private at the client's request; see [Anonyome's White Paper](https://anonyome.com/wp-content/uploads/2025/12/Digital-Credentials-for-Education-White-Paper-1.pdf). |
+| **Industry capstone** | TypeScript, React, Express, Redis, Docker, Azure | A credential verifier proof of concept for an industry client: secure sessions, over 90% test coverage, CI/CD. Code is private at the client's request; see [White Paper](https://anonyome.com/wp-content/uploads/2025/12/Digital-Credentials-for-Education-White-Paper-1.pdf). |
 
 ## 🔐 Security and networking
 
